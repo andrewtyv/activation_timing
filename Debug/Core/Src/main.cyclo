@@ -1,0 +1,22 @@
+../Core/Src/main.cpp:103:24:uint32_t f32_to_u32(float)	1
+../Core/Src/main.cpp:109:21:float u32_to_f32(uint32_t)	1
+../Core/Src/main.cpp:116:20:void compiler_barrier()	1
+../Core/Src/main.cpp:120:20:void measure_barrier()	1
+../Core/Src/main.cpp:128:13:void dwt_init()	1
+../Core/Src/main.cpp:134:24:uint32_t dwt_cycles()	1
+../Core/Src/main.cpp:139:21:float ct_select_f32(float, float, uint32_t)	1
+../Core/Src/main.cpp:150:21:float ct_copysign1(float)	1
+../Core/Src/main.cpp:155:24:uint32_t ct_mask_abs_gt_limit(float)	1
+../Core/Src/main.cpp:170:14:float core(float)	1
+../Core/Src/main.cpp:180:14:float ct_relu(float)	2
+../Core/Src/main.cpp:188:14:float ct_tanh(float)	1
+../Core/Src/main.cpp:201:14:float ct_sigmoid(float)	1
+../Core/Src/main.cpp:224:5:int main()	5
+../Core/Src/main.cpp:322:6:void SystemClock_Config()	3
+../Core/Src/main.cpp:371:6:void PeriphCommonClock_Config()	2
+../Core/Src/main.cpp:392:13:void MX_I2C1_Init()	2
+../Core/Src/main.cpp:426:13:void MX_I2S2_Init()	2
+../Core/Src/main.cpp:460:13:void MX_I2S3_Init()	2
+../Core/Src/main.cpp:494:13:void MX_SPI1_Init()	2
+../Core/Src/main.cpp:532:13:void MX_GPIO_Init()	1
+../Core/Src/main.cpp:617:6:void Error_Handler()	1
